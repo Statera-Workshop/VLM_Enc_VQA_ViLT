@@ -1,0 +1,17 @@
+{
+ "name": "vlm_vilt",
+ "group": "VLM",
+ "stage": "S-infer",
+ "verdict": "fail",
+ "reason": "answers near chance",
+ "metric": "yes/no accuracy",
+ "value": 0.4,
+ "chance": 0.5,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.003,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 07:45",
+ "notes": "dandelin/vilt-b32-finetuned-vqa; 100 balanced questions; said yes 86"
+}
